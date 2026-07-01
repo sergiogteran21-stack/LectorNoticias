@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "titulo": "Avances en la Inteligencia Artificial en 2026",
+    "autor": "Sofía Martínez",
+    "fecha": "2026-07-01",
+    "contenido": "Las nuevas arquitecturas de software permiten procesar datos locales con un consumo energético 50% menor.",
+    "imagen": "https://picsum.photos/id/0/300/200"
+  },
+  {
+    "id": 2,
+    "titulo": "El telescopio espacial descubre un nuevo exoplaneta",
+    "autor": "Lucas Silva",
+    "fecha": "2026-06-28",
+    "contenido": "El planeta se encuentra en la zona habitable de su estrella y presenta fuertes indicios de atmósfera densa.",
+    "imagen": "https://picsum.photos/id/1025/300/200"
+  }
+]

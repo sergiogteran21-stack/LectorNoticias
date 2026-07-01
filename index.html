@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lector de Noticias AJAX</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Portal de Noticias en Tiempo Real</h1>
+    
+    <button id="btn-cargar">Refrescar Noticias</button>
+
+    <main id="contenedor-noticias">
+        <p class="mensaje-estado">Haz clic en el botón para cargar las noticias por primera vez.</p>
+    </main>
+
+    <div id="modal-noticia" class="modal">
+        <div class="modal-contenido">
+            <span class="btn-cerrar">&times;</span>
+            <h2 id="modal-titulo"></h2>
+            <div id="modal-meta" class="noticia-meta"></div>
+            <p id="modal-cuerpo"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
